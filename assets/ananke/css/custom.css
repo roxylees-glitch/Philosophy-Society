@@ -105,6 +105,31 @@ header nav a:first-of-type {
   letter-spacing: -0.01em;
 }
 
+header nav {
+  padding-top: 1rem !important;
+  padding-bottom: 1rem !important;
+}
+
+/* Nav links: small spaced caps */
+header nav ul li a:first-of-type {
+  font-family: var(--sans);
+  font-size: 0.78rem !important;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+}
+
+/* Quiet underline on the link you hover */
+header nav ul li a {
+  padding-bottom: 0.25rem;
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.2s ease, color 0.2s ease;
+}
+
+header nav ul li a:hover {
+  border-bottom-color: var(--accent);
+}
+
 header h1 {
   font-family: var(--serif);
   font-weight: 500;
@@ -145,7 +170,7 @@ footer a:hover {
   color: var(--accent) !important;
 }
 
-/* ---------- Home page: centred, no scrolling ---------- */
+/* ---------- Home page ---------- */
 
 .is-home main {
   display: flex;
@@ -164,9 +189,10 @@ footer a:hover {
 .is-home main p {
   max-width: 34rem;
   margin: 0 auto 1rem;
-  font-size: 1.05rem;
-  line-height: 1.6;
-  color: var(--text);
+  font-family: var(--sans);
+  font-size: 1rem;
+  line-height: 1.7;
+  color: var(--muted);
 }
 
 .is-home main p:first-of-type {
@@ -177,100 +203,52 @@ footer a:hover {
   margin-bottom: 1.5rem;
 }
 
-/* Logo on a cream panel so it reads on the dark background */
+/* Logo sits directly on the navy, turned light */
 .is-home main img {
   display: block;
-  margin: 1.5rem auto 0;
-  max-height: 22vh;
   width: auto;
-  padding: 1rem 1.5rem;
-  background: var(--paper);
-  border-radius: 2px;
+  max-height: 20vh;
+  margin: 0 auto 2rem;
+  padding: 0;
+  background: none;
+  border-radius: 0;
+  filter: invert(1) sepia(0.2);
+  mix-blend-mode: screen;
 }
 
-@media (max-width: 800px) {
-  /* one normal page scroll: intro first, then the grid */
-  body:has(.magazine) {
-    height: auto;
-    overflow: visible;
-  }
-
-  body:has(.magazine) main {
-    flex: 1 0 auto;
-  }
-
-  body:has(.magazine) footer {
-    display: block;
-  }
-
-  .magazine {
-    display: block;
-    height: auto;
-  }
-
-  .magazine-about {
-    max-height: none;
-    overflow: visible;
-    border-right: 0;
-    border-bottom: 1px solid var(--line);
-    padding: 1.5rem 1rem;
-  }
-
-  .magazine-about p:first-child {
-    font-size: 1.1rem;
-  }
-
-  /* grid is at least one full screen tall, longer if there are more rows */
-  .magazine-grid {
-    min-height: 100dvh;
-    overflow: visible;
-    grid-template-columns: repeat(2, 1fr);
-    grid-auto-rows: minmax(9rem, auto);
-  }
-
-  .tile {
-    padding: 1rem;
-  }
-
-  .tile-title {
-    font-size: 1.15rem;
-    overflow-wrap: break-word;
-  }
-
-  .is-home main p:first-of-type {
-    font-size: 1.3rem;
-  }
-
-  /* header: stack the site name above the links so nothing overlaps */
-  header nav,
-  header nav > div {
-    display: flex !important;
-    flex-direction: column !important;
-    align-items: flex-start !important;
-    gap: 0.75rem;
-  }
-
-  header nav > div > a:first-child {
-    display: block;
-    font-size: 1.25rem;
-    line-height: 1.2;
-  }
-
-  header nav ul {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.5rem 1.25rem;
-    margin: 0;
-    padding: 0;
-    list-style: none;
-  }
-
-  header nav ul li {
-    margin: 0;
-    padding: 0 !important;
-  }
+.is-home main p:has(img) + p {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 1.6rem;
+  line-height: 1.35;
+  color: var(--text);
 }
-/* ---------- Article pages: readable column ---------- */
+
+.is-home main p:has(img) + p::after {
+  content: "";
+  display: block;
+  width: 3rem;
+  height: 2px;
+  margin: 1.5rem auto 0;
+  background: var(--accent);
+}
+
+/* Home: no big title, no empty hero block, no site name in the bar */
+.is-home header h1,
+.is-home header h2,
+.is-home header nav ~ div {
+  display: none !important;
+}
+
+.is-home header nav > div > a:first-child {
+  display: none !important;
+}
+
+.is-home header nav > div {
+  justify-content: flex-end !important;
+}
+
+/* ---------- Article pages ---------- */
 
 main article {
   max-width: 40rem;
@@ -301,39 +279,57 @@ main blockquote {
   color: var(--muted);
 }
 
-/* ---------- Magazine page: fixed header, scrolling grid ---------- */
-
-body:has(.magazine) {
-  height: 100vh;
-  height: 100dvh;
-  overflow: hidden;
+/* Articles: hide the banner title, keep the one inside the article */
+body:has(main article h1) > header nav ~ div {
+  display: none !important;
 }
 
-body:has(.magazine) header {
-  flex: 0 0 auto;
+main article header {
+  border-bottom: 0;
+  padding-top: 2rem;
 }
 
-body:has(.magazine) main {
-  flex: 1 1 auto;
-  min-height: 0;
-  padding: 0;
+main article header aside {
+  font-family: var(--sans);
+  font-size: 0.75rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent) !important;
 }
 
-body:has(.magazine) footer {
-  display: none;
+main article header h1 {
+  font-family: var(--serif);
+  font-weight: 500;
+  font-size: clamp(2rem, 5vw, 3.25rem) !important;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  margin: 0.75rem 0 1rem !important;
+  text-align: left;
+  color: var(--text) !important;
 }
+
+main article header time {
+  color: var(--muted) !important;
+}
+
+/* Pages with notitle: true get a slim header with no big title */
+.no-title header nav ~ div,
+.no-title header h1,
+.no-title header h2 {
+  display: none !important;
+}
+
+/* ---------- Magazine page: narrow screens (default) ----------
+   About paragraph sits on top of the tiles and the whole page
+   scrolls normally. */
 
 .magazine {
-  display: grid;
-  grid-template-columns: var(--about-width) 1fr;
-  height: 100%;
   color: var(--text);
 }
 
 .magazine-about {
-  padding: 2rem 1.75rem;
-  border-right: 1px solid var(--line);
-  overflow: hidden;
+  padding: 1.5rem 1rem;
+  border-bottom: 1px solid var(--line);
   font-size: 1rem;
   line-height: 1.65;
 }
@@ -345,19 +341,17 @@ body:has(.magazine) footer {
 .magazine-about p:first-child {
   font-family: var(--serif);
   font-style: italic;
-  font-size: 1.3rem;
+  font-size: 1.1rem;
   line-height: 1.4;
 }
 
-/* Scrollable grid; faint hatch shows through any empty cells */
+/* Faint hatch shows through any empty cells */
 .magazine-grid {
   counter-reset: tile;
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
-  grid-auto-rows: minmax(13rem, auto);
-  align-content: start;
-  overflow-y: auto;
-  min-height: 0;
+  grid-template-columns: repeat(2, 1fr);
+  grid-auto-rows: minmax(9rem, auto);
+  min-height: 100dvh;
   background-color: var(--bg);
   background-image: repeating-linear-gradient(
     135deg,
@@ -373,7 +367,7 @@ body:has(.magazine) footer {
   display: flex;
   flex-direction: column;
   justify-content: flex-start;
-  padding: 1.5rem;
+  padding: 1rem;
   background-color: var(--bg);
   color: var(--text);
   text-decoration: none;
@@ -396,9 +390,10 @@ body:has(.magazine) footer {
   margin: 0;
   font-family: var(--serif);
   font-weight: 500;
-  font-size: 1.45rem;
+  font-size: 1.15rem;
   line-height: 1.2;
   letter-spacing: -0.01em;
+  overflow-wrap: break-word;
   color: inherit;
 }
 
@@ -431,123 +426,104 @@ body:has(.magazine) footer {
   color: var(--accent-dark);
 }
 
-/* ---------- Mobile ---------- */
+/* ---------- Magazine page: wide screens ----------
+   About paragraph is a fixed column to the left of the tiles.
+   Only the tiles scroll. */
 
-@media (max-width: 800px) {
+@media (min-width: 801px) {
+  body:has(.magazine) {
+    height: 100vh;
+    height: 100dvh;
+    overflow: hidden;
+  }
+
+  body:has(.magazine) header {
+    flex: 0 0 auto;
+  }
+
+  body:has(.magazine) main {
+    flex: 1 1 auto;
+    min-height: 0;
+    padding: 0;
+  }
+
+  body:has(.magazine) footer {
+    display: none;
+  }
+
   .magazine {
-    grid-template-columns: 1fr;
-    grid-template-rows: auto 1fr;
+    display: grid;
+    grid-template-columns: var(--about-width) 1fr;
+    height: 100%;
   }
 
   .magazine-about {
-    border-right: 0;
-    border-bottom: 1px solid var(--line);
-    padding: 1rem;
-    max-height: 30vh;
-    overflow-y: auto;
+    padding: 2rem 1.75rem;
+    border-bottom: 0;
+    border-right: 1px solid var(--line);
+    overflow-y: auto; /* only scrolls if the text is taller than the screen */
   }
 
   .magazine-about p:first-child {
-    font-size: 1.1rem;
+    font-size: 1.3rem;
   }
 
   .magazine-grid {
-    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
-    grid-auto-rows: minmax(9rem, auto);
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    grid-auto-rows: minmax(13rem, auto);
+    align-content: start;
+    overflow-y: auto;
+    min-height: 0;
   }
 
   .tile {
-    padding: 1rem;
+    padding: 1.5rem;
   }
 
   .tile-title {
-    font-size: 1.15rem;
+    font-size: 1.45rem;
   }
+}
 
+/* ---------- Small screens: header and home tweaks ---------- */
+
+@media (max-width: 800px) {
   .is-home main p:first-of-type {
     font-size: 1.3rem;
   }
+
+  /* Stack the site name above the links so nothing overlaps */
+  header nav,
+  header nav > div {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 0.75rem;
+  }
+
+  header nav > div > a:first-child {
+    display: block;
+    font-size: 1.25rem;
+    line-height: 1.2;
+  }
+
+  header nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1.25rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  header nav ul li {
+    margin: 0;
+    padding: 0 !important;
+  }
 }
 
-/* Nav: small spaced caps for links, serif only for the site name */
-header nav {
-  padding-top: 1.25rem !important;
-  padding-bottom: 1.25rem !important;
-}
 
-header nav ul li a:first-of-type {
-  font-family: var(--sans);
-  font-size: 0.78rem !important;
-  font-weight: 500;
-  text-transform: uppercase;
-  letter-spacing: 0.14em;
-}
-
-/* Home: remove the repeated title, let the logo be the masthead */
-.is-home header h1,
-.is-home header h2 {
+/* Home: hide the site name in the bar (every link that is not a menu item) */
+.is-home header nav a:not(li a) {
   display: none !important;
-}
-
-.is-home header h2 {
-  display: none !important;
-}
-
-.is-home main img {
-  background: none;
-  padding: 0;
-  border-radius: 0;
-  filter: invert(1) sepia(0.2);
-  mix-blend-mode: screen;
-  max-height: 20vh;
-  margin: 0 auto 2rem;
-}
-
-/* Home text hierarchy: serif lead, quieter sans body */
-.is-home main p {
-  font-family: var(--sans);
-  font-size: 1rem;
-  line-height: 1.7;
-  color: var(--muted);
-}
-
-.is-home main p:has(img) + p {
-  font-family: var(--serif);
-  font-style: italic;
-  font-size: 1.6rem;
-  line-height: 1.35;
-  color: var(--text);
-}
-
-.is-home main p:has(img) + p::after {
-  content: "";
-  display: block;
-  width: 3rem;
-  height: 2px;
-  margin: 1.5rem auto 0;
-  background: var(--accent);
-}
-
-
-
-/* Home: remove the empty hero block so the header is a slim bar */
-.is-home header nav ~ div {
-  display: none !important;
-}
-
-/* Header bar: same height on every page, name left, links right */
-header nav {
-  padding-top: 1rem !important;
-  padding-bottom: 1rem !important;
-}
-
-/* Quiet underline on the link you hover */
-header nav ul li a {
-  padding-bottom: 0.25rem;
-  border-bottom: 1px solid transparent;
-  transition: border-color 0.2s ease, color 0.2s ease;
-}
-
-header nav ul li a:hover {
-  border-bottom-color: var(--accent);
 }

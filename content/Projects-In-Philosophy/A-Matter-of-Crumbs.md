@@ -17,6 +17,7 @@ rescuing, but food waste matters. Producing food uses resources and throwing it 
 them. The question is what should guide our judgement: the amount of food, the effort required to
 save it or the difference saving it is likely to make? Aristotle’s virtue ethics and consequentialism
 offer different ways to explore where we might draw that line.
+
 To understand whether or not my brother has taken his principle too far, we can look to Aristotle, for
 whom virtue is rarely a matter of absolute rules or the blind application of rigid formulas. In the
 Nicomachean Ethics, virtue is defined as a mean between two extremes: a deficiency on one side and
@@ -25,6 +26,7 @@ resource management, the virtue in question might be framed as a form of prudent
 one extreme lies the vice of deficiency, profligacy or wastefulness, where food is carelessly discarded
 without a second thought. On the other extreme lies an excess, a scrupulosity so rigid that it risks
 degenerating into absurdity or obsession.
+
 Aristotle’s Doctrine of the Mean is not a mathematical average. The mean is relative to us, to the
 situation and to the context (Aristotle 2000, 2.6, 1106a26–1107a8). Finding it requires practical
 wisdom (phronesis) - the intellectual virtue that allows a person to discern the right action, for the
@@ -32,6 +34,7 @@ right reasons, in the right manner, at the right time (Aristotle 2000, 6.5, 1140
 to dinner, phronesis suggests whether a leftover is worth saving depends on the circumstances.
 Packing up half a lasagna to eat for lunch tomorrow is comfortably virtuous. But what about a single
 roast potato, a small spoon of rice or a streak of hummus?
+
 When I asked my brother about his insistence on boxing up these “micro-leftovers” (a term he would
 certainly reject), his reasoning was grounded in a clear moral conviction: wasting food is wrong,
 particularly given its ecological footprint. In his view, saving even a single bite is a concrete way to
@@ -46,6 +49,7 @@ insisting on a takeaway container for a single bite of food an act of true prude
 undue rigidity - what we might playfully call hyper-stewardship? If the principle of not wasting food
 becomes an unyielding dogma divorced from context, it risks losing the flexibility that defines true
 practical wisdom.
+
 Whether my brother has crossed that line or whether the rest of us are simply desensitised to habitual
 waste remains open to debate. What Aristotle makes clear, however, is that virtue resides not in rigid
 adherence to a blanket rule, but in the fine-tuned balance of reason, context and intent.
@@ -66,6 +70,7 @@ container generates more carbon emissions than the natural decomposition of two 
 then insisting on saving those bites might actually produce a net negative outcome for the
 environment. That would be an ironic result, given it is the exact outcome my brother seeks to
 prevent.
+
 Of course, a rule-consequentialist might counter that the habit itself produces long-term benefits
 (Hooker 2000, chaps. 2–3). If adhering strictly to a zero-waste rule trains us to buy less, portion better
 and remain acutely conscious of our consumption habits, the cumulative benefit over a lifetime could
@@ -74,6 +79,7 @@ Ultimately, both virtue ethics and consequentialism push us beyond a simplistic 
 versus “thrifty”. Aristotle reminds us that a good principle loses its power when severed from
 practical wisdom and moral proportion. Consequentialism shows us that in a complex material world,
 even well-intentioned acts of conservation carry hidden ecological costs.
+
 Where does this leave my brother and his solitary roast potato? In a world that treats food as
 disposable, he maintains an uncompromised moral stance. His stubborn habit serves as a quiet rebuke
 to our collective carelessness - even if the takeaway box carries its own carbon debt. Whether his
@@ -81,6 +87,8 @@ insistence is an act of hyper-stewardship or true prudence, it forces a question
 avoid: if saving a crumb feels excessive, is it because the act itself is disproportionate, or because we
 have become far too comfortable letting food go to waste?
 
-Bibliography
+**Bibliography**
+
 Aristotle. 2000. Nicomachean Ethics. Translated by Roger Crisp. Cambridge University Press.
+
 Hooker, Brad. 2000. Ideal Code, Real World: A Rule-Consequentialist Theory of Morality. Oxford University Press

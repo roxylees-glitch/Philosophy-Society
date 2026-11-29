@@ -18,6 +18,7 @@ baby blind and new to the world, squinting in the unfamiliar light that promises
 uncertain things. My body is always sluggish in the morning, leaden and in protest of doing
 just about anything, comfortable in the warmth and softness of the linen and cotton that
 entombs me in its wonderful embrace. It is like a womb I guess, just a bit drier.
+
 Of course, it is never my body that wakes up first, always the first thing before I have even
 opened my eyes and ended that wonderful, much needed recharge, I am plagued by a
 veritable salvo of thoughts. It always is perturbing to think about thinking itself but I
@@ -51,11 +52,7 @@ In the dream world, nothing is so complicated by reality. When I am asleep, the 
 of metalinguistics into a metaphysical system of understanding the patterns of human
 thought is not something that for one arises in the mind and for second bothers me in the
 slightest because I do not have to extrapolate the points. This is what got me thinking about
-language. The philosophy of language is something that I have read about from time to time
-
-[^1]:I am talking about Wittgenstein and NOT Hitler
-
-but as always happens to be the case with philosophy, I hit that wall of incipient, insistent
+language. The philosophy of language is something that I have read about from time to time but as always happens to be the case with philosophy, I hit that wall of incipient, insistent
 questioning of the spirit of a seven year old that has just discovered mechanical thinking and
 begins to reason “BUT WHY” in a petulant tone expecting me to somehow come to a
 definitive answer. I usually get too angry at my points of doubt and so I just go about my day
@@ -103,7 +100,6 @@ language then how the hell can any of the thoughts be truly our own. If one set 
 propositions simply has to be formulated in a certain way, then how can any new
 propositions be brought into the world? How in any concrete sense can we begin to make
 new observations on or about the world that can be used to develop new outlooks on the
-
 world? If every observation has been made before and we know the fundamental viewpoints
 that underpin life in a general sense, then how can anything ever be discovered?
 You can see how ideas snowball. I have heard the term “shower thoughts” before and it does
@@ -152,3 +148,5 @@ sacks that will want to buy them; a world where an even sadder sack sits on his 
 watching absently and thinking he is a philosopher because he questions things. Maybe I’ve
 got some beer leftover from last night. Maybe Diogenes was right. I need to find myself a
 barrel.
+
+[^1]:I am talking about Wittgenstein and NOT Hitler

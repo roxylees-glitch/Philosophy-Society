@@ -17,7 +17,7 @@ its fur. Surely, just one touch wouldn’t hurt. His finger lightly skims its su
 velvety mould resting on damp skin. But something’s wrong. He freezes, surrounded by running
 footsteps, and hears a shrill scream, “Darren’s touching the Cheese!” echoing across the field. And the
 Cheese Touch hysteria ensues.
-
+(image)
 This is Kinney’s Diary of a Wimpy Kid, an illustrated epic detailing the tween experience of an
 awkward, slouchy and prematurely balding Greg Heffley. And in his world, to have the Cheese Touch
 is middle school pariahhood. Only one person at a time is infected, passing it on by touching a fellow
@@ -40,7 +40,7 @@ Therefore, Pharmakos both depends on and contradicts the city boundary, delibera
 ‘Other’ for the sole purpose of its expulsion. Similarly, the Cheese Touch can only be transferred to
 individuals within Greg’s middle school community- the outsider must come from within for the
 scapegoat mechanism to function. Both rituals also use the language of disease to denote their victims,
-
+(image)
 extending a metaphor of physical contagion into the symbolic realm. Girard explains that ‘the victim
 is considered a polluted object, whose living presence contaminates everything that comes in contact
 with it and whose death purges the community of its ills’. Derrida thought that the contagion
@@ -70,7 +70,7 @@ Cheese Touch represents a counter-mechanism capable of nullifying their mimetic 
 transforms the abstract fear of being a loser into the terror of a concrete individual. More importantly,
 it unifies the school community as they come together to reject and expel the scapegoat. Greg notes
 that once the Cheese Touch was gone, kids tried desperately to recreate it, supporting the Girardian
-
+(image)
 reading that the Cheese Touch exemplifies a systemic ritual of exclusion that is ingrained in human
 society. Girard draws on the literature of Proust, Dostoevsky and Flaubert in his analyses, but Kinney
 works just as nicely.
@@ -80,7 +80,7 @@ He compares his method of deduction to evolutionary theory; he uses fragments of
 texts to piece together a hidden, structural reality. This structural compulsion toward scapegoating is
 evident in the Cheese Touch. Its intangible mark and the arbitrary finger-crossing ritual is reliant on
 social harmony and shared beliefs in a way akin to religion. The Cheese Touch relies on the tacit
-
+(image)
 consent of an entire collective group in order to function; they are drawn together by their mutual fear
 of the polluted outsider. Girard notes that Biblical stories usually take the side of the scapegoat victim,
 noting that this exposes the arbitrariness of the victim choice. The Bible has a distinct
