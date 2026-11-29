@@ -8,4 +8,4 @@ Projects in Philosophy is the name of our philosophy magazine. We publish philos
 
 Have a look at our articles, the second issue was published December 2026, on the theme "Leftovers". 
 
-Each writer also edited another piece shown her. 
+Each writer also edited another piece shown here. 
