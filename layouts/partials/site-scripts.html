@@ -1,0 +1,7 @@
+{{ if .IsHome }}
+<script>document.body.classList.add("is-home");</script>
+{{ end }}
+
+{{ if .Params.notitle }}
+<script>document.body.classList.add("no-title");</script>
+{{ end }}

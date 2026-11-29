@@ -1,0 +1,28 @@
+baseURL = 'http://kclphilosophysociety.com/'
+locale = 'en-us'
+title = "King's College London Philosophy Society"
+theme = 'ananke'
+
+
+# config/_default/menus.toml
+[[menu.main]]
+name = "Home"
+pageRef = "/"
+weight = 10
+
+[[menu.main]]
+name = "Projects in Philosophy"
+pageRef = "/Projects-In-Philosophy/"
+weight = 20
+
+[[menu.main]]
+name = "About"
+pageRef = "/About/"
+weight = 30
+
+[params]
+custom_css = ["custom.css"]
+
+[params.ananke]
+show_recent_posts = false
+

@@ -1,0 +1,15 @@
+{{ define "main" }}
+<div class="magazine">
+  <aside class="magazine-about">
+    {{ .Content }}
+  </aside>
+  <div class="magazine-grid">
+    {{ range .Pages }}
+    <a class="tile" href="{{ .RelPermalink }}">
+      <h2 class="tile-title">{{ .Title }}</h2>
+      <p class="tile-author">{{ .Params.author }}</p>
+    </a>
+    {{ end }}
+  </div>
+</div>
+{{ end }}

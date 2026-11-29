@@ -1,0 +1,483 @@
+@import url("https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,400&family=Inter:wght@400;500&display=swap");
+
+:root {
+  --bg: #1c2040;
+  --bg-deep: #151833;
+  --paper: #f1e9d8;
+  --ink: #1c2040;
+  --text: #f1e9d8;
+  --muted: rgba(241, 233, 216, 0.7);
+  --accent: #ff7a59;
+  --accent-dark: #c2410c;
+  --line: rgba(241, 233, 216, 0.28);
+  --about-width: 300px;
+  --serif: "Fraunces", Georgia, "Times New Roman", serif;
+  --sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+/* ---------- Base ---------- */
+
+html {
+  background: var(--bg);
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  min-height: 100dvh;
+  margin: 0;
+  background: var(--bg) !important;
+  color: var(--text);
+  font-family: var(--sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+main {
+  flex: 1 0 auto;
+}
+
+/* Ananke's grey and black text classes all become cream */
+main [class*="near-"],
+main [class*="gray"],
+main [class*="black"],
+main [class*="mid-"] {
+  color: inherit !important;
+}
+
+main a:not(.tile) {
+  color: var(--accent);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+main a:not(.tile):hover {
+  color: var(--paper);
+}
+
+main img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* ---------- Header (all pages) ---------- */
+
+header,
+header [class*="bg-"] {
+  background-color: var(--bg) !important;
+  background-image: none !important;
+}
+
+header {
+  border-bottom: 1px solid var(--line);
+}
+
+header [class*="pv"]:not(nav),
+header [class*="pt"]:not(nav),
+header [class*="pb"]:not(nav) {
+  padding-top: 1rem !important;
+  padding-bottom: 1rem !important;
+}
+
+header,
+header > div,
+header .cover {
+  min-height: 0 !important;
+  height: auto !important;
+}
+
+header a {
+  color: var(--text) !important;
+  text-decoration: none !important;
+  font-family: var(--sans);
+  transition: color 0.2s ease;
+}
+
+header a:hover {
+  color: var(--accent) !important;
+}
+
+/* Site name top left in serif */
+header nav > div > a:first-child,
+header nav a:first-of-type {
+  font-family: var(--serif);
+  font-weight: 500;
+  letter-spacing: -0.01em;
+}
+
+header h1 {
+  font-family: var(--serif);
+  font-weight: 500;
+  font-size: clamp(1.75rem, 4vw, 2.75rem) !important;
+  letter-spacing: -0.02em;
+  margin: 0 !important;
+  color: var(--text) !important;
+}
+
+header h2 {
+  font-size: clamp(0.95rem, 2vw, 1.2rem) !important;
+  font-weight: 400;
+  margin: 0.25rem 0 0 !important;
+  color: var(--muted) !important;
+}
+
+/* ---------- Footer (all pages) ---------- */
+
+footer,
+footer [class*="bg-"] {
+  background: transparent !important;
+}
+
+footer {
+  border-top: 1px solid var(--line);
+  padding: 1rem 1.5rem;
+}
+
+footer,
+footer a,
+footer [class*="white"],
+footer [class*="gray"] {
+  color: var(--muted) !important;
+  font-size: 0.85rem;
+}
+
+footer a:hover {
+  color: var(--accent) !important;
+}
+
+/* ---------- Home page: centred, no scrolling ---------- */
+
+.is-home main {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem 1.5rem;
+}
+
+.is-home main article,
+.is-home main article > div {
+  text-align: center;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.is-home main p {
+  max-width: 34rem;
+  margin: 0 auto 1rem;
+  font-size: 1.05rem;
+  line-height: 1.6;
+  color: var(--text);
+}
+
+.is-home main p:first-of-type {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 1.6rem;
+  line-height: 1.35;
+  margin-bottom: 1.5rem;
+}
+
+/* Logo on a cream panel so it reads on the dark background */
+.is-home main img {
+  display: block;
+  margin: 1.5rem auto 0;
+  max-height: 22vh;
+  width: auto;
+  padding: 1rem 1.5rem;
+  background: var(--paper);
+  border-radius: 2px;
+}
+
+/* Lock to one screen only when there is room; small screens can scroll */
+@media (min-width: 700px) and (min-height: 640px) {
+  body.is-home {
+    height: 100dvh;
+    overflow: hidden;
+  }
+
+  .is-home main {
+    min-height: 0;
+  }
+}
+
+/* ---------- Article pages: readable column ---------- */
+
+main article {
+  max-width: 40rem;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+main article p,
+main article li {
+  font-family: var(--serif);
+  font-size: 1.15rem;
+  line-height: 1.75;
+}
+
+main article h2,
+main article h3 {
+  font-family: var(--serif);
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  margin-top: 2rem;
+}
+
+main blockquote {
+  margin: 1.5rem 0;
+  padding-left: 1.25rem;
+  border-left: 2px solid var(--accent);
+  font-style: italic;
+  color: var(--muted);
+}
+
+/* ---------- Magazine page: fixed header, scrolling grid ---------- */
+
+body:has(.magazine) {
+  height: 100vh;
+  height: 100dvh;
+  overflow: hidden;
+}
+
+body:has(.magazine) header {
+  flex: 0 0 auto;
+}
+
+body:has(.magazine) main {
+  flex: 1 1 auto;
+  min-height: 0;
+  padding: 0;
+}
+
+body:has(.magazine) footer {
+  display: none;
+}
+
+.magazine {
+  display: grid;
+  grid-template-columns: var(--about-width) 1fr;
+  height: 100%;
+  color: var(--text);
+}
+
+.magazine-about {
+  padding: 2rem 1.75rem;
+  border-right: 1px solid var(--line);
+  overflow: hidden;
+  font-size: 1rem;
+  line-height: 1.65;
+}
+
+.magazine-about p {
+  margin: 0 0 1.25rem;
+}
+
+.magazine-about p:first-child {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 1.3rem;
+  line-height: 1.4;
+}
+
+/* Scrollable grid; faint hatch shows through any empty cells */
+.magazine-grid {
+  counter-reset: tile;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  grid-auto-rows: minmax(13rem, auto);
+  align-content: start;
+  overflow-y: auto;
+  min-height: 0;
+  background-color: var(--bg);
+  background-image: repeating-linear-gradient(
+    135deg,
+    transparent 0 9px,
+    rgba(241, 233, 216, 0.06) 9px 10px
+  );
+}
+
+/* ---------- Tiles ---------- */
+
+.tile {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  padding: 1.5rem;
+  background-color: var(--bg);
+  color: var(--text);
+  text-decoration: none;
+  border-right: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+.tile::before {
+  counter-increment: tile;
+  content: counter(tile, decimal-leading-zero);
+  font-family: var(--serif);
+  font-size: 0.9rem;
+  color: var(--accent);
+  margin-bottom: 1rem;
+  transition: color 0.25s ease;
+}
+
+.tile-title {
+  margin: 0;
+  font-family: var(--serif);
+  font-weight: 500;
+  font-size: 1.45rem;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  color: inherit;
+}
+
+.tile-author {
+  margin: auto 0 0;
+  padding-top: 1.25rem;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--accent);
+  text-decoration: none;
+  transition: color 0.25s ease;
+}
+
+.tile:hover,
+.tile:focus-visible {
+  background-color: var(--paper);
+  color: var(--ink);
+}
+
+.tile:hover .tile-title,
+.tile:focus-visible .tile-title {
+  color: var(--ink);
+}
+
+.tile:hover::before,
+.tile:hover .tile-author,
+.tile:focus-visible::before,
+.tile:focus-visible .tile-author {
+  color: var(--accent-dark);
+}
+
+/* ---------- Mobile ---------- */
+
+@media (max-width: 800px) {
+  .magazine {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto 1fr;
+  }
+
+  .magazine-about {
+    border-right: 0;
+    border-bottom: 1px solid var(--line);
+    padding: 1rem;
+    max-height: 30vh;
+    overflow-y: auto;
+  }
+
+  .magazine-about p:first-child {
+    font-size: 1.1rem;
+  }
+
+  .magazine-grid {
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+    grid-auto-rows: minmax(9rem, auto);
+  }
+
+  .tile {
+    padding: 1rem;
+  }
+
+  .tile-title {
+    font-size: 1.15rem;
+  }
+
+  .is-home main p:first-of-type {
+    font-size: 1.3rem;
+  }
+}
+
+/* Nav: small spaced caps for links, serif only for the site name */
+header nav {
+  padding-top: 1.25rem !important;
+  padding-bottom: 1.25rem !important;
+}
+
+header nav ul li a:first-of-type {
+  font-family: var(--sans);
+  font-size: 0.78rem !important;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+}
+
+/* Home: remove the repeated title, let the logo be the masthead */
+.is-home header h1,
+.is-home header h2 {
+  display: none !important;
+}
+
+.is-home header h2 {
+  display: none !important;
+}
+
+.is-home main img {
+  background: none;
+  padding: 0;
+  border-radius: 0;
+  filter: invert(1) sepia(0.2);
+  mix-blend-mode: screen;
+  max-height: 20vh;
+  margin: 0 auto 2rem;
+}
+
+/* Home text hierarchy: serif lead, quieter sans body */
+.is-home main p {
+  font-family: var(--sans);
+  font-size: 1rem;
+  line-height: 1.7;
+  color: var(--muted);
+}
+
+.is-home main p:has(img) + p {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 1.6rem;
+  line-height: 1.35;
+  color: var(--text);
+}
+
+.is-home main p:has(img) + p::after {
+  content: "";
+  display: block;
+  width: 3rem;
+  height: 2px;
+  margin: 1.5rem auto 0;
+  background: var(--accent);
+}
+
+
+
+/* Home: remove the empty hero block so the header is a slim bar */
+.is-home header nav ~ div {
+  display: none !important;
+}
+
+/* Header bar: same height on every page, name left, links right */
+header nav {
+  padding-top: 1rem !important;
+  padding-bottom: 1rem !important;
+}
+
+/* Quiet underline on the link you hover */
+header nav ul li a {
+  padding-bottom: 0.25rem;
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.2s ease, color 0.2s ease;
+}
+
+header nav ul li a:hover {
+  border-bottom-color: var(--accent);
+}
