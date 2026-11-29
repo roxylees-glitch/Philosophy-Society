@@ -6,7 +6,7 @@ author= 'Sonny Bennett'
 +++
 
 
-# A day in the life
+
 
 *An excerpt from the journal of an unimportant and therefore unnamed protagonist dated a
 few weeks ago*

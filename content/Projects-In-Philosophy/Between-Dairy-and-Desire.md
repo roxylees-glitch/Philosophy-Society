@@ -4,7 +4,7 @@ draft = false
 title = 'Between Dairy and Desire: Reading ‘Diary of a Wimpy Kid’ through the lens of Rene Girard’s Mimetic Theory'
 author = 'Amy Grendelmeier'
 +++
-# Between Dairy and Desire: Reading ‘Diary of a Wimpy Kid’ through the lens of Rene Girard’s Mimetic Theory
+
 
 The leftover in question: an abandoned slice of Swiss, rotting slowly in the corner of a middle school
 basketball court. It’s wrapped in a delicate fuzz, spotted blue-grey, luminous and rancid in the midday

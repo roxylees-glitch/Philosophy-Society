@@ -1,11 +1,11 @@
 +++
 
 draft = false
-title = 'What Do We Owe the Defeated'
+title = 'What Do We Owe the Defeated?'
 author = 'Tanvita Koushik'
 +++
 
-# What do we owe the defeated?
+
 
 *By Tanvita Koushik, a First-Year studying Politics and International Affairs* 
 

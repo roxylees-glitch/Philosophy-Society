@@ -5,7 +5,6 @@ title = 'The Plimsoll Line'
 author = ' Isabel Helen Way'
 +++
 
-## The Plimsoll Line
 
 I heard a story once about a friend of a friend’s mother. She keeled over the breakfast table, right in the cereal. “A brain aneurysm,” a friend said. Dead at 45, or something. Too young, two kids. Completely random. *How horrible*, I remember thinking, or maybe I didn’t. Either way, I thought of it briefly and forgot it faster.
 

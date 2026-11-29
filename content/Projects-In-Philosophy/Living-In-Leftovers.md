@@ -1,12 +1,12 @@
 +++
 
 draft = false
-title = 'Living in Leftovers'
+title = 'Living in Leftovers: The Phenomenology of Ruins'
 author = 'Thomas Bradford-McCormac'
 +++
-**Living in Leftovers: The Phenomenology of Ruins** 
 
-**![][image1]***The temple of Juno in Agrigento, (1828-1830) by Casper David Friedrich* 
+
+![][image1]*The temple of Juno in Agrigento, (1828-1830) by Casper David Friedrich* 
 
 I am strolling through the streets of a city and happen upon its cathedral. The pavis is swarmed with all manner of people. A vast sea of bodies and faces; tourists, some excited some bored. Worshippers and pilgrims full of awe and reverence, professionals, for whom the cathedral grounds is a mere route to work. Businesses, opportunists and scammers, trying to make money, who, if they were around two thousand years ago, their tables would have been flipped by the God of this temple as he drove them out with a whip. 
 

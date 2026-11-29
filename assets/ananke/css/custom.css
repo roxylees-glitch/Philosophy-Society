@@ -188,18 +188,88 @@ footer a:hover {
   border-radius: 2px;
 }
 
-/* Lock to one screen only when there is room; small screens can scroll */
-@media (min-width: 700px) and (min-height: 640px) {
-  body.is-home {
-    height: 100dvh;
-    overflow: hidden;
+@media (max-width: 800px) {
+  /* one normal page scroll: intro first, then the grid */
+  body:has(.magazine) {
+    height: auto;
+    overflow: visible;
   }
 
-  .is-home main {
-    min-height: 0;
+  body:has(.magazine) main {
+    flex: 1 0 auto;
+  }
+
+  body:has(.magazine) footer {
+    display: block;
+  }
+
+  .magazine {
+    display: block;
+    height: auto;
+  }
+
+  .magazine-about {
+    max-height: none;
+    overflow: visible;
+    border-right: 0;
+    border-bottom: 1px solid var(--line);
+    padding: 1.5rem 1rem;
+  }
+
+  .magazine-about p:first-child {
+    font-size: 1.1rem;
+  }
+
+  /* grid is at least one full screen tall, longer if there are more rows */
+  .magazine-grid {
+    min-height: 100dvh;
+    overflow: visible;
+    grid-template-columns: repeat(2, 1fr);
+    grid-auto-rows: minmax(9rem, auto);
+  }
+
+  .tile {
+    padding: 1rem;
+  }
+
+  .tile-title {
+    font-size: 1.15rem;
+    overflow-wrap: break-word;
+  }
+
+  .is-home main p:first-of-type {
+    font-size: 1.3rem;
+  }
+
+  /* header: stack the site name above the links so nothing overlaps */
+  header nav,
+  header nav > div {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 0.75rem;
+  }
+
+  header nav > div > a:first-child {
+    display: block;
+    font-size: 1.25rem;
+    line-height: 1.2;
+  }
+
+  header nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1.25rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  header nav ul li {
+    margin: 0;
+    padding: 0 !important;
   }
 }
-
 /* ---------- Article pages: readable column ---------- */
 
 main article {

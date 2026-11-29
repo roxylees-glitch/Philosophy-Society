@@ -6,9 +6,9 @@ author = 'Anaah Afzal'
 +++
 
 
-# “Should I stop reading?”
 
-Is a concept of an experiment I imagined as an unpopular opposite of the claims that saturate reading platforms: “I gave up social media for a month: here is what I learnt.” 
+
+...Is a concept of an experiment I imagined as an unpopular opposite of the claims that saturate reading platforms: “I gave up social media for a month: here is what I learnt.” 
 
 Replace the subject for any of today's vices and you could find a multitude of accounts of people relinquishing what so many consider a burden on their quality of life. In their commentary, we see an uncomfortable period of withdrawal followed by moments of clarity, a renewed calendar comprised of  ample time spent on assumed quality substitutes. Even if it's not giving up a bad thing, the act of starting something good from scratch is a much more decorated, observed, and broadcasted habit. It made me wonder: why is doing the opposite so far less recounted? What I mean is not the ending of something bad, or the starting of something better. Rather, the ending of something good. Why don't we feel the empty space, the weight of ceasing to engage in a good when we fail to replace it with anything else? Ok, maybe the time we spent doing that good thing eventually becomes filled by a replacement. However, that action is less conscious and more gradual. Instead of making the conscious switch, the easy vices spill back into place like a long dragged out familiar. 
 

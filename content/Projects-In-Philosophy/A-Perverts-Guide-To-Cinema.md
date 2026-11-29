@@ -1,10 +1,10 @@
 +++
 
 draft = false
-title = 'A Perverts Guide to Cinema'
+title = 'Commentary on A Perverts Guide to Cinema for Phil-review'
 author = 'Rilinda Bytyqi'
 +++
-# Commentary on *A Pervert's Guide to Cinema* for Phil-review
+
 
 **The Superficiality of my Desires:   
 Expanding on Slavoj Žižek’s *‘A Pervert's Guide to Cinema’***

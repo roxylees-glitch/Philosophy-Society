@@ -5,7 +5,7 @@ title = 'The Severed Ear: Can a Fragment Reveal the Whole?'
 author = 'Diya Parekh'
 +++
 
-# The Severed Ear: Can a Fragment Reveal the Whole?
+
 
 In David Lynch’s psychological thriller film, *Blue Velvet* (1986), a young man discovers a severed human ear lying in a field. The discovery is at once grotesque and strangely ordinary: an object abandoned in the grass, detached from the body to which it once belonged, and it is where everything begins. What starts as an encounter with a fragment becomes an attempt to reconstruct the world from which it came. The ear is evidence of an absent reality, a remainder through which something larger might be recovered. But what, precisely, can a fragment tell us about the whole? And when we attempt to reconstruct that whole, are we discovering something that already exists, or constructing a narrative that makes the fragment intelligible?
 

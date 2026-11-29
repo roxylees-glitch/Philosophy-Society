@@ -1,11 +1,11 @@
 +++
 
 draft = false
-title = 'Our Modern Divorce From Nature What Is to Be Done'
-author =''
+title = 'Our Modern Divorce From Nature: What Is to Be Done?'
+author ='Anna'
 +++
 
-# Our Modern Divorce From Nature: What Is To Be Done?
+
 
 Most of us, perhaps prompted by our school English classes, have discovered that the further back in time we go through published literature, the more difficult it becomes to carve out trails of meaning from the forests of obscure imagery and archaic language. This overall decline in our comprehension of older texts can be explained by the natural course of linguistic evolution: semantic alterations of words, changes in grammatical conventions and the cyclical revision of common vocabulary with every generation. Yet when examining the specific words more vulnerable to obsolescence, a pattern comes into view: a large proportion of the words modern readers cannot recognise in older texts relate to nature. From more familiar words such as ‘river’, ‘hill’ and ‘meadow’ to less frequent and often unknown words including ‘gleaner’, ‘linnet’ and ‘bourn’, naturalistic vocabulary has endured a dramatic decline in popularity over the last two centuries. (Barkham and Richardson 2025\)
 

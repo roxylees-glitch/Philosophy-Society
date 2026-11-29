@@ -1,11 +1,11 @@
 +++
 
 draft = false
-title = 'Half of What Filled the World'
+title = 'Half of What Filled the World: A Historical Analysis of Yang Zhu’s Philosophy '
 Author = 'Ka Ji'
 +++
 
-# Half of What Filled the World: A Historical Analysis of Yang Zhu’s Philosophy 
+
 
 **Introduction**
 

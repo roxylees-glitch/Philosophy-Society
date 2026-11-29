@@ -7,7 +7,6 @@ author = 'Riley Frankland'
 
 
 
-# The Problem With Crumbs
 *On leftovers, identity, and the philosophical issue of bread: **A crumb of philosophy***  
    
 There is a loaf of bread on the kitchen table. It has a crust, a soft middle, and a standard, recognisable shape. I can point to it, pick it up, and agree that it is one loaf of bread: one single thing. It is, at least for now, an uncontroversial object. I go ahead and cut a slice, tear that slice in half, take a bite. A few crumbs collect beside it which are later wiped away. Eventually the whole loaf is gone. But at what point, exactly, did the loaf cease to exist? Surely the obvious answer is that it disappeared gradually, through a series of entirely ordinary events. But this answer conceals a difficulty: at no stage did the bread undergo a single, decisive transformation from 'bread' to 'not-bread'. Rather, it became smaller, less recognisable, less useful as a loaf. Its matter was split, scattered and consumed. We seem to think we know what happened to it, and yet it proves to be surprisingly difficult to pinpoint when this change occurred and the loaf ceased to exist. This problem questions not only what change occured in the bread, but more so what makes something the thing that it is, and how much change can an object undergo before it loses its original identity. It turns out, a plain and simple loaf of bread leads us to one of the oldest problems in metaphysics: The problem of identity.  

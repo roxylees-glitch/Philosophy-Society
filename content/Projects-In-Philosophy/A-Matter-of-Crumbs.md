@@ -5,7 +5,7 @@ title = 'A Matter of Crumbs'
 author = 'Sarah Huang'
 +++
 
-A Matter of Crumbs
+
 
 At the end of a restaurant meal, my brother will always pack up even a small morsel of food rather
 than leave it behind. I admire his commitment to not wasting food. But when a leftover is closer to a
