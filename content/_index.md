@@ -4,7 +4,7 @@ draft = false
 title = ""
 
 +++
-![logo](https://www.kclsu.org/asset/Organisation/7338/Philosophy-Society-Banner-Black.png)
+![King's College London Philosophy Society logo](/images/philosophy-society-logo.png)
 Hello!
 Welcome to the website for KCL Philosophy Society. 
 
