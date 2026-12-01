@@ -13,13 +13,13 @@ Lucy O’Brien and James Laing provide accounts for the phenomenon known in phil
 
  The essay begins with section 1, where I will argue against Laing’s claim that the disruptive  nature of ordinary self-consciousness makes it impossible to simultaneously experience two states of  awareness simultaneously. This is the reason why he questions the feasibility of O’Brien’s position. I  will defend O’Brien by presenting and analysing a counterexample. In section 2, I will challenge Laing’s  condition according to which the gaze of another is the central element that explains and accounts for  the disruption we experience while feeling self-conscious. I will refute this notion by showing that the  gaze of another cannot account for this disruption in a wide variety of cases. Then, I will show how  O’Brien’s view, according to which this disruption is caused by our thinking about others thinking about  us, is better able to accommodate a wide variety of cases and should therefore be preferable to Laing’s.  The last section concludes and answers the title question, where it’s asserted that ordinary self 
 
-[^1] O'Brien, Lucy (2011). Ordinary self-consciousness. In JeeLoo Liu & John Perry, Consciousness and the Self: New Essays.  New York: Cambridge University Press. p. 106  
+[^1]: O'Brien, Lucy (2011). Ordinary self-consciousness. In JeeLoo Liu & John Perry, Consciousness and the Self: New Essays.  New York: Cambridge University Press. p. 106  
 
-[^2] Laing, J. (2022). Ordinary self-consciousness as philosophical problem. European Journal of Philosophy, 30(2), p. 718\.  https\://doi.org/10.1111/ejop.12695  
+[^2]: Laing, J. (2022). Ordinary self-consciousness as philosophical problem. European Journal of Philosophy, 30(2), p. 718\.  https\://doi.org/10.1111/ejop.12695  
 
-[^3] O'Brien, Lucy (2011). Ordinary self-consciousness. In JeeLoo Liu & John Perry, Consciousness and the Self: New Essays.  New York: Cambridge University Press. p. 112  
+[^3]: O'Brien, Lucy (2011). Ordinary self-consciousness. In JeeLoo Liu & John Perry, Consciousness and the Self: New Essays.  New York: Cambridge University Press. p. 112  
 
-[^4] Laing, J. (2022). Ordinary self-consciousness as philosophical problem. European Journal of Philosophy, 30(2), p. 712\.  https\://doi.org/10.1111/ejop.12695   
+[^4]: Laing, J. (2022). Ordinary self-consciousness as philosophical problem. European Journal of Philosophy, 30(2), p. 712\.  https\://doi.org/10.1111/ejop.12695   
 consciousness is not merely seen as a social phenomenon, because it is dependent on imaginative as  well as social inputs.  
 
 ## Section 1
@@ -32,7 +32,7 @@ We should be sceptical of Laing’s assertion that ordinary self-consciousness m
 
  In Sartre’s analogy we are clearly presented with a single state of awareness, and this is  demonstrated by the fact that the exteroceptive awareness of the hand touching me and my interoceptive  experience of pressure in my body will always reflect one another. If you touch me softly, the pressure  exerted on my hand won’t amount to much and so the impact felt by me will be minimal. Likewise, if  you strike me more hardly, the pressure felt will increase pari passu. The same can’t be said for the  
 
-[^5] Laing, J. (2022). Ordinary self-consciousness as philosophical problem. European Journal of Philosophy, 30(2), p. 715\.  https\://doi.org/10.1111/ejop.12695   
+[^5]: Laing, J. (2022). Ordinary self-consciousness as philosophical problem. European Journal of Philosophy, 30(2), p. 715\.  https\://doi.org/10.1111/ejop.12695   
 states of awareness experienced while trying on clothes. My personal judgments of how I look need not  reflect or influence in any way the imagined judgments of me I attribute to others, and vice versa. I  might think that I like how I look, while knowing that others will not like it, or while not knowing  whether others will like it. Or I might not like what I’m wearing, while knowing that others will. Also,  consider that if these states of awareness were not distinct, they couldn’t occur separately. But this is  obviously wrong. We can be aware of whether we like how we look or not without considering how we  would look in the eyes of others, and vice versa. Imagine putting clothes on privately in your own  bedroom with the intent to amuse yourself, or putting on a uniform focusing entirely on the fact that  others will judge you based on your compliance to the dress code. Because these cognitive processes  activate under distinct triggers and conditions, and do not rely on one another for their structural  existence, their simultaneous occurrence in ordinary self- consciousness represents an interplay of two  distinct states of awareness, rather than a unified, complex state.  
 
 This counterexample appears to suggest that feeling self-conscious does not necessarily  preclude us from experiencing multiple states of awareness at once, refuting one of Laing’s objections  against O’Brien’s view. It could be argued that the analogy offered by the practice of putting clothes on  is not appropriate, as Laing is clear that prototypical cases of ordinary self-consciousness require the  presence of the gaze of another. In the following section, I will offer some counterexamples to this  condition.  
@@ -45,7 +45,7 @@ Laing presents a strong and a weak argument to defend the claim that the gaze of
 
 conscious after you trip over an object on the floor, even if nobody saw, on account of how clumsy you  know you must have looked. The feeling might be instantaneous, but it is real nonetheless. Or to borrow  
 
-[^6] Laing, J. (2022). Ordinary self-consciousness as philosophical problem. European Journal of Philosophy, 30(2), p. 714\.  https\://doi.org/10.1111/ejop.12695   
+[^6]: Laing, J. (2022). Ordinary self-consciousness as philosophical problem. European Journal of Philosophy, 30(2), p. 714\.  https\://doi.org/10.1111/ejop.12695   
 one of O’Brien’s examples, ‘imagine you are dancing on your own in your study. You could suddenly  disengage from your leaping, seeing yourself from the outside, and thereby coming to feel self conscious about what you are doing’.[^7] More examples could be presented, but I think that the ones  discussed so far should suffice in giving us reason to question Laing’s condition according to which  another person’s gaze is necessary in cases of ordinary self-consciousness.  
 
  Importantly, the disruptions brought up in these cases are other-involving, as these cases are  not triggered until the agent begins to think about what others would think of them. To be able to think  about what others would think of you, you must place yourself in the mind of the other, similarly to  when you have feeling of empathy, and mimic the way you would expect them to think and behave.  Although the mental process is internal and caused by your own imagination, it does strike me as other 
@@ -68,7 +68,7 @@ consciousness before another’s attention.
 
 As Laing correctly points out, not every experience of ourselves as we appear from the outside is  conducive to feeling self-conscious, it is so only in those ‘cases in which these externalised experiences  
 
-[^7] O'Brien, Lucy (2011). Ordinary self-consciousness. In JeeLoo Liu & John Perry, Consciousness and the Self: New Essays.  New York: Cambridge University Press. p. 112  
+[^7]: O'Brien, Lucy (2011). Ordinary self-consciousness. In JeeLoo Liu & John Perry, Consciousness and the Self: New Essays.  New York: Cambridge University Press. p. 112  
 of oneself take an anxiety-inducing form.’[^8] In turn, these cases are anxiety-inducing because ‘they  reveal to me the deep disparity between my assumptions about how I appear to others and how I actually  appear to others. This disparity ... makes me lose my confidence in my ability to know how I am likely  to appear.’ The problem with Laing’s weaker argument, however, is that the anxiety induced in situations  where we feel self-conscious doesn’t necessarily depend on the disparity described by Laing. Take the  religious father example from above. If I set a holy text on fire and then realise that my father is  watching, I will correctly assess that he is feeling very disappointed, and it is on account of this  assessment that I know to be correct that I feel anxious. Laing’s point can’t account for all cases of  anxiety within self-conscious situations, so I’d suggest that we shouldn’t adopt it to undermine  O’Brien’s account. On the contrary, Laing’s consideration might provide a chance to offer further  plausibility to O’Brien’s position. After all, the anxiety in question seems to be better accounted for by  our ability to imagine what others would think of us and our tendency to believe in the accuracy of our  own assessments. We feel anxious because we anticipate that what we imagined will come true, and  this notion seems to apply to a larger variety of cases than Laing’s. In the next section, I will sum up  the points raised so far and explain why ordinary self-consciousness is not merely social phenomenon.  
 
 **Conclusion**
@@ -79,7 +79,7 @@ consciousness, an absent feature of O’Brien’s account. Throughout this essay
 
 consciousness to a “parasitic” outlier, it lacks the explanatory scope to account for these daily  phenomena. O’Brien’s approach, then, which positions the imagination as a core component, remains  the preferable framework.  
 
-[^8] Laing, J. (2022). Ordinary self-consciousness as philosophical problem. European Journal of Philosophy, 30(2), p. 715\.  https\://doi.org/10.1111/ejop.12695   
+[^8]: Laing, J. (2022). Ordinary self-consciousness as philosophical problem. European Journal of Philosophy, 30(2), p. 715\.  https\://doi.org/10.1111/ejop.12695   
 References  
 
 O'Brien, Lucy (2011). Ordinary self-consciousness. In JeeLoo Liu & John Perry, Consciousness and the  Self: New Essays. New York: Cambridge University Press. pp. 101-122  
