@@ -5,7 +5,7 @@ title = 'Between Dairy and Desire: Reading ‘Diary of a Wimpy Kid’ through th
 author = 'Amy Grendelmeier'
 +++
 
-
+![Greg Heffley image](static/images/WimpyKid1.png)
 The leftover in question: an abandoned slice of Swiss, rotting slowly in the corner of a middle school
 basketball court. It’s wrapped in a delicate fuzz, spotted blue-grey, luminous and rancid in the midday
 sun. A shadow looms over it, inching closer. This is Darren Walsh, soon to be the original victim of
