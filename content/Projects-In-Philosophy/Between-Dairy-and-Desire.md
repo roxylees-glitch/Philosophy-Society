@@ -70,7 +70,8 @@ Cheese Touch represents a counter-mechanism capable of nullifying their mimetic 
 transforms the abstract fear of being a loser into the terror of a concrete individual. More importantly,
 it unifies the school community as they come together to reject and expel the scapegoat. Greg notes
 that once the Cheese Touch was gone, kids tried desperately to recreate it, supporting the Girardian
-(image)
+![Playground image](/images/WimpyKid2)
+
 reading that the Cheese Touch exemplifies a systemic ritual of exclusion that is ingrained in human
 society. Girard draws on the literature of Proust, Dostoevsky and Flaubert in his analyses, but Kinney
 works just as nicely.
