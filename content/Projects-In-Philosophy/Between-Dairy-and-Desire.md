@@ -25,6 +25,7 @@ classmate. Greg tapes his fingers together to keep them crossed, the only way to
 transmission. The Cheese Touch is more than a game of tag. Victims remain ‘infected’ and socially
 shunned for months before successfully being able to pass it on, if ever. In fact, every Cheese Touch
 pandemic ends with a victim leaving the school.
+
 Although details differ, the story feels familiar. We tend to gang up on and punish individuals who are
 perceived as threats to social order, exemplified by modern cancel culture and right-wing populism.
 René Girard, a French social philosopher and literary critic, was fascinated by this phenomenon of the
@@ -49,19 +50,23 @@ representative of both cure and disease, were burned to reestablish a purity tha
 due to the innate ambiguity of meaning. Girard developed this by bringing it outside of the realm of
 language. While he also connected violence with establishing a boundary between purity and
 contagion, he thought that this could be derived from human nature itself.
+
 Girard was interested in the fundamental compulsion to desire what others have or want. He thought
 of desire as a triangular relation between three parties: a subject, a model and the desired object. The
 subject’s desire is mediated by a model, whose own desire for the object makes it desirable. It’s
 uncomfortable to be confronted with the idea that our desires do not spring from our relationship with
 the desired object itself, but are rather always mediated through a third party. But it seems hard to
 fully deny. As he explained in one of his 2007 Stanford lectures:
+
 "We would like our desires to come from our deepest selves, our personal depths- but if it did, it
 would not be desire.”
+
 Inevitably, the subject and model begin to compete for the same object of desire. This escalates the
 desire of both, leading to violence. Or rather, violence is this process of mimetic appropriation itself.
 The desire for this object, and the mimetic rivalry that follows, continues to spread and infect a
 community. Social order begins to splinter as individuals are pitted against each other. Individual
 difference dissolves into a state of reciprocal conflict. So, what saves us?
+
 In Diary of a Wimpy Kid, Greg Heffley longs for popularity. This is embodied by his model, the most
 popular kid in school, Bryce Anderson. There is a rigid social ranking that each classmate falls into
 (Heffley is 52nd by his calculation), all in competition for the top spot. This fight for status creates
@@ -75,6 +80,7 @@ that once the Cheese Touch was gone, kids tried desperately to recreate it, supp
 reading that the Cheese Touch exemplifies a systemic ritual of exclusion that is ingrained in human
 society. Girard draws on the literature of Proust, Dostoevsky and Flaubert in his analyses, but Kinney
 works just as nicely.
+
 Girard’s thought was also heavily influenced by his religious beliefs. He thought that generative
 violence (the destruction of a single victim) was able to be logically deduced from myths and rituals.
 He compares his method of deduction to evolutionary theory; he uses fragments of evidence from
@@ -89,6 +95,7 @@ noting that this exposes the arbitrariness of the victim choice. The Bible has a
 recognisable. Comparably, we also experience the Cheese Touch from a victim’s perspective. When
 Greg claims that he threw the cheese away to save Rowley from embarrassment after he was made to
 eat it, Greg is temporarily ostracised before he manages to pass it onto an unaware exchange student.
+
 A potential criticism of mimetic theory is that by treating ideas and psychological states as the
 primary drivers of reality, it ignores the concrete material conditions behind desire, conflict and
 violence. For example, it doesn’t take into account Rowley’s utter indifference to the popularity
@@ -100,7 +107,9 @@ intensified by competition, I would say that this has no obvious connection to t
 scapegoat. Desire isn’t always linked to rivalry, and Girard’s reasoning that society would fall apart
 without this mechanism seems overstated. But I’ve still enjoyed his help in deciphering this odious
 leftover. And his framework evokes a profound question: what if violence is intrinsic to social
-harmony? Indeed, collective violence is often justified by its moral function: the preservation of social
+harmony? 
+
+Indeed, collective violence is often justified by its moral function: the preservation of social
 order. But it seems hypocritical that society condemns violence while reserving its right to exercise it.
 Perhaps the distinction between legitimate and illegitimate violence lies not in the nature of the acts
 themselves but in the (sometimes cheesy) social structures that give them meaning.
