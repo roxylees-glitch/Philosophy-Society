@@ -5,7 +5,9 @@ title = ""
 
 +++
 ![King's College London Philosophy Society logo](/images/philosophy-society-logo.png)
+
 Hello!
+
 Welcome to the website for KCL Philosophy Society. 
 
 We do lots of fun things like a Tuesday discussion and (currently Wednesday) book club. We also have social events and academic talks. 
