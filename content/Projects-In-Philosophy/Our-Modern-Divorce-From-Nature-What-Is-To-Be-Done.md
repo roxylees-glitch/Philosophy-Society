@@ -2,7 +2,7 @@
 
 draft = false
 title = 'Our Modern Divorce From Nature: What Is to Be Done?'
-author ='Anna'
+author ='Anna Bocharova'
 +++
 
 
