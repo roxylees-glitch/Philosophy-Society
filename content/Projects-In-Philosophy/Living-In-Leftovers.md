@@ -8,7 +8,7 @@ author = 'Thomas Bradford-McCormac'
 
 ![][image1]*The temple of Juno in Agrigento, (1828-1830) by Casper David Friedrich* 
 
-I am strolling through the streets of a city and happen upon its cathedral. The pavis is swarmed with all manner of people. A vast sea of bodies and faces; tourists, some excited some bored. Worshippers and pilgrims full of awe and reverence, professionals, for whom the cathedral grounds is a mere route to work. Businesses, opportunists and scammers, trying to make money, who, if they were around two thousand years ago, their tables would have been flipped by the God of this temple as he drove them out with a whip. 
+I am strolling through the streets of a city and happen upon its cathedral. The pavis is swarmed with all manner of people. A vast sea of bodies and faces; tourists, some excited some bored. Worshippers and pilgrims full of awe and reverence, professionals, for whom the cathedral grounds is a mere route to work. Businesses, opportunists and scammers, trying to make money. If they were around two thousand years ago, their tables would have been flipped by the God of this temple as he drove them out with a whip. 
 
 I move past them and their endless noise and enter the cathedral. Now, I am surrounded by the quiet ambience of echoing footsteps and perhaps the mumblings of various tour groups. I am in total awe of the architecture; every stone is imbued with purpose. The pointed arches and ribbed vaulting tower above me in perfect symmetry. I walk through the nave, my shoes ringing with every step on the intricately titled floor. The halls are flooded with coloured light, beaming through the stained-glass windows depicting all sorts of religious scenes and saints. Erected in stone is the image of a woman, sorrowful and mourning, in her arms is the corpse of a man, the corpse of a god, the corpse of her son. I lock eyes with her, her face of cold inanimate stone feels so alive, and the pain in her face feels so real. I look past her, and perched upon the top of a pillar is the face of a grotesque. Its fiendish grin filled with evil and sin, and the consequences of damnation. All of these features are working harmoniously with the purpose of glorifying the divine, pointing heavenward, and making me feel small and humble. Yet among the murmuring tourists, the sound of the cars and the traffic outside, and the sight of people filming and taking photos, I cannot help but feel hollow, as if something is missing. The building stands in all of its glory, but It feels as though I'm not getting the full picture. 
 
@@ -37,7 +37,7 @@ Ice on the arch scarred the storm-wall,
 
 old, eroded, weathered and worn." 
 
-*The Ruin* (8th \- 9th century) Translation by richard Fahey 
+*The Ruin* (8th \- 9th century) Translation by Richard Fahey 
 
 While it is of course true that cathedrals and churches and grand structures evoke the sublime, ruins have qualities to them that the pristine buildings do not, and evoke feelings that they cannot. My goal then is to try to articulate how these places make us feel, and our differing values towards them, and then try to identify the psychological change that occurs when the cathedral ruins, and its purpose seemingly becomes void. It is my belief that ruination does not necessarily remove value from a building, and in fact can even add a different sort of value. Although the ruin is my avenue for exploring this, it is something that is present in all modern life. It is as if we are living in the ruin. We are surrounded by former grandeur that we can no longer really understand. However, we do try to hold onto the leftovers of these worlds long gone, through glorified simulacra and role plays of the past. It is this I think, that makes me feel quite hollow. 
 
@@ -95,7 +95,7 @@ It reminds me in some ways to being close to someone with Alzheimer’s. If ever
 
 This often leads me to feel quite mournful, in a way that doesn't just feel like nostalgia. A similar reflective feeling of the ruin can be felt with the leftovers that we currently live in. 
 
-**Hauntology \- Living in the ruin** 
+## Hauntology \- Living in the ruin** 
 
 Hauntology, in the way it is used by Mark Fisher, is a term coined by Jacques Derrida in *Specters of Marx* in which it had a much more political connotation. Although this connotation is not separable from the concept, Fisher's use of the concept focuses on diagnosing our culture which has lost its sense of future. In his works he speaks of lost futures, that were slowly cancelled. He thinks that 21st century culture has stalled. Where the 20th century saw constant development and innovation, the 21st so far has culturally been mere pastiche and revival. It is not the same as a mere nostalgia, as it does not miss the past *per se*, but is instead mourning the future that the past seemed to promise and never arrived. It is not restorative, but reflective. 
 
