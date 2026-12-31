@@ -41,9 +41,7 @@ Pharmakoi, or scapegoats, would be maintained at public expense for the purpose 
 Therefore, Pharmakos both depends on and contradicts the city boundary, deliberately creating an
 ‘Other’ for the sole purpose of its expulsion. Similarly, the Cheese Touch can only be transferred to
 individuals within Greg’s middle school community- the outsider must come from within for the
-scapegoat mechanism to function. Both rituals also use the language of disease to denote their victims,
-(image)
-extending a metaphor of physical contagion into the symbolic realm. Girard explains that ‘the victim
+scapegoat mechanism to function. Both rituals also use the language of disease to denote their victims, extending a metaphor of physical contagion into the symbolic realm. Girard explains that ‘the victim
 is considered a polluted object, whose living presence contaminates everything that comes in contact
 with it and whose death purges the community of its ills’. Derrida thought that the contagion
 metaphor exemplified his belief that violence was inherent to language itself; the Pharmakoi,
@@ -87,9 +85,7 @@ violence (the destruction of a single victim) was able to be logically deduced f
 He compares his method of deduction to evolutionary theory; he uses fragments of evidence from
 texts to piece together a hidden, structural reality. This structural compulsion toward scapegoating is
 evident in the Cheese Touch. Its intangible mark and the arbitrary finger-crossing ritual is reliant on
-social harmony and shared beliefs in a way akin to religion. The Cheese Touch relies on the tacit
-(image)
-consent of an entire collective group in order to function; they are drawn together by their mutual fear
+social harmony and shared beliefs in a way akin to religion. The Cheese Touch relies on the tacit consent of an entire collective group in order to function; they are drawn together by their mutual fear
 of the polluted outsider. Girard notes that Biblical stories usually take the side of the scapegoat victim,
 noting that this exposes the arbitrariness of the victim choice. The Bible has a distinct
 ‘counter-mythical thrust’ - by exposing the scapegoat mechanism, it becomes more easily
