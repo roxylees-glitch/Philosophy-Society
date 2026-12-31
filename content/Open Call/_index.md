@@ -6,5 +6,5 @@ title = 'Open Call'
 
 Submissions for issue 3 of Projects in Philosophy Magazine are officially open!
 
-#Pitching Guide
+# Pitching Guide
 
