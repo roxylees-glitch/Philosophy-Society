@@ -377,13 +377,8 @@ main article header time {
 }
 
 .tile::before {
-  counter-increment: tile;
-  content: counter(tile, decimal-leading-zero);
-  font-family: var(--serif);
-  font-size: 0.9rem;
-  color: var(--accent);
-  margin-bottom: 1rem;
-  transition: color 0.25s ease;
+  content: none;
+  display: none;
 }
 
 .tile-title {
