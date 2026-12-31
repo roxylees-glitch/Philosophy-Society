@@ -18,7 +18,7 @@ its fur. Surely, just one touch wouldn’t hurt. His finger lightly skims its su
 velvety mould resting on damp skin. But something’s wrong. He freezes, surrounded by running
 footsteps, and hears a shrill scream, “Darren’s touching the Cheese!” echoing across the field. And the
 Cheese Touch hysteria ensues.
-(image)
+
 This is Kinney’s Diary of a Wimpy Kid, an illustrated epic detailing the tween experience of an
 awkward, slouchy and prematurely balding Greg Heffley. And in his world, to have the Cheese Touch
 is middle school pariahhood. Only one person at a time is infected, passing it on by touching a fellow
