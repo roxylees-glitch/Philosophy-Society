@@ -6,6 +6,7 @@ notitle= true
 +++
 
 King's College London Philosophy Society was established in 1930. 
+![book image](/images/Kant_image.HEIC)
 
 The current committee is: Roxy Lees, Ethan Littlewood, Vivianne Voineag, Shania Retnasingam, Madi Davidson, Raackavi Rajaseelan and Peter Ross. 
 
